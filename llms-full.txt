@@ -11,111 +11,111 @@ Crypto-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios
 
 ## Features
 
-- [Crypto-TA overview](https://acorbin3.github.io/crypto-ta/): Candlestick charts for about 250 coins with 50+ indicators, one-tap backtests on past prices and price alerts. On iPhone and Android, no account.
-- [A crypto chart with RSI, MACD and 50+ other indicators](https://acorbin3.github.io/crypto-ta/crypto-chart-rsi-macd/): Add RSI, MACD, Bollinger Bands and 50+ other indicators to a live crypto candlestick chart on iPhone or Android. No account and no ads.
-- [Backtest a crypto strategy on your phone, with no code](https://acorbin3.github.io/crypto-ta/backtest-crypto-strategy-app/): Run six preset strategies, such as a MACD cross or RSI 30/70, against past candles for a coin and compare each with buy and hold. No code needed.
-- [Crypto price alerts with no account and no sign-up](https://acorbin3.github.io/crypto-ta/crypto-price-alert-no-account/): Set a price alert for Bitcoin or any of the top 250 coins and get a notification when it crosses your price. No sign-up and no ads.
-- [A crypto market cap list for your phone: the top 250 coins](https://acorbin3.github.io/crypto-ta/crypto-market-cap-list-app/): See the top 250 coins by market cap with price, 24-hour change and a 7-day trend line. Star favorites to keep them on top. No account, no ads.
-- [A crypto candlestick chart app with 13 time periods](https://acorbin3.github.io/crypto-ta/crypto-candlestick-chart-app/): Live candlestick charts for about 250 coins in 13 time periods, from 1 minute to 1 week. Pan, zoom and read exact values. No ads, no account.
-- [Pivot points on a crypto chart: support and resistance levels](https://acorbin3.github.io/crypto-ta/crypto-pivot-points-app/): Draw classic, DeMark and Fibonacci pivot levels on a crypto candlestick chart. Daily or weekly levels are calculated for you. No account, no ads.
+- [Crypto-TA overview](https://backflippedstudios.com/crypto-ta/): Candlestick charts for about 250 coins with 50+ indicators, one-tap backtests on past prices and price alerts. On iPhone and Android, no account.
+- [A crypto chart with RSI, MACD and 50+ other indicators](https://backflippedstudios.com/crypto-ta/crypto-chart-rsi-macd/): Add RSI, MACD, Bollinger Bands and 50+ other indicators to a live crypto candlestick chart on iPhone or Android. No account and no ads.
+- [Backtest a crypto strategy on your phone, with no code](https://backflippedstudios.com/crypto-ta/backtest-crypto-strategy-app/): Run six preset strategies, such as a MACD cross or RSI 30/70, against past candles for a coin and compare each with buy and hold. No code needed.
+- [Crypto price alerts with no account and no sign-up](https://backflippedstudios.com/crypto-ta/crypto-price-alert-no-account/): Set a price alert for Bitcoin or any of the top 250 coins and get a notification when it crosses your price. No sign-up and no ads.
+- [A crypto market cap list for your phone: the top 250 coins](https://backflippedstudios.com/crypto-ta/crypto-market-cap-list-app/): See the top 250 coins by market cap with price, 24-hour change and a 7-day trend line. Star favorites to keep them on top. No account, no ads.
+- [A crypto candlestick chart app with 13 time periods](https://backflippedstudios.com/crypto-ta/crypto-candlestick-chart-app/): Live candlestick charts for about 250 coins in 13 time periods, from 1 minute to 1 week. Pan, zoom and read exact values. No ads, no account.
+- [Pivot points on a crypto chart: support and resistance levels](https://backflippedstudios.com/crypto-ta/crypto-pivot-points-app/): Draw classic, DeMark and Fibonacci pivot levels on a crypto candlestick chart. Daily or weekly levels are calculated for you. No account, no ads.
 
 ## Guides
 
-- [How to read a crypto candlestick chart](https://acorbin3.github.io/crypto-ta/guides/how-to-read-crypto-candlestick-chart/): What a candle's body, wicks and color tell you, and what changes on a market that never closes.
-- [How to read RSI on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/how-to-read-rsi-crypto/): What the RSI number measures, what 70, 30 and 50 mean, and why it can stay extreme for a long time.
-- [MACD explained for crypto charts](https://acorbin3.github.io/crypto-ta/guides/macd-explained-for-crypto/): The MACD line, signal line and histogram, what each cross means, and why the values can't be compared between coins.
-- [Bollinger Bands explained for crypto charts](https://acorbin3.github.io/crypto-ta/guides/bollinger-bands-explained-crypto/): How the bands are calculated, what a touch and a squeeze mean, and how %B and Band Width fit in.
-- [SMA vs EMA on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/sma-vs-ema-crypto/): How the two averages are calculated, why the EMA turns sooner, and what common periods cover on a 24/7 market.
-- [Which time frame to look at on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/best-time-frame-crypto-charts/): How to match the chart period to your question, why to check a second one, and when crypto candles close.
-- [What backtesting is, and what it cannot tell you](https://acorbin3.github.io/crypto-ta/guides/what-is-backtesting-crypto/): How a trading rule is replayed on past prices, what the result numbers mean, and why a good result proves little.
-- [Moving average crossovers: what they are and how they are tested](https://acorbin3.github.io/crypto-ta/guides/moving-average-crossover-explained/): What a crossover, a golden cross and a death cross are, why they lag, and the steps a backtest follows.
-- [How to calculate pivot points for a crypto chart](https://acorbin3.github.io/crypto-ta/guides/how-to-calculate-crypto-pivot-points/): The classic pivot formulas, a worked Bitcoin example, and how to pick a daily close on a 24/7 market.
-- [How crypto price alerts work and why they can be late](https://acorbin3.github.io/crypto-ta/guides/why-crypto-price-alerts-are-late/): The two ways alerts are built, the reasons one arrives late or never, and settings that help.
-- [What market cap rank means in crypto](https://acorbin3.github.io/crypto-ta/guides/what-market-cap-rank-means/): How market cap and rank are worked out, what the supply figures mean, and what the ranking leaves out.
-- [Why crypto prices differ between exchanges and apps](https://acorbin3.github.io/crypto-ta/guides/why-crypto-prices-differ-between-exchanges/): Why every exchange has its own price, what keeps them close, and what the gaps do to charts and alerts.
-- [BTC pair vs USD pair: reading a chart priced in Bitcoin](https://acorbin3.github.io/crypto-ta/guides/btc-pair-vs-usd-chart/): What ETH/BTC and other BTC pairs measure, why they can move against the dollar chart, and where they mislead.
-- [How to read the Ichimoku cloud on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/): The five Ichimoku lines, how the cloud is read, why two lines sit ahead of price, and settings used for crypto.
-- [How to read volume on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/how-to-read-crypto-trading-volume/): What volume bars and 24h volume measure, how OBV works, and why crypto volume depends on the exchange.
+- [How to read a crypto candlestick chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-candlestick-chart/): What a candle's body, wicks and color tell you, and what changes on a market that never closes.
+- [How to read RSI on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-rsi-crypto/): What the RSI number measures, what 70, 30 and 50 mean, and why it can stay extreme for a long time.
+- [MACD explained for crypto charts](https://backflippedstudios.com/crypto-ta/guides/macd-explained-for-crypto/): The MACD line, signal line and histogram, what each cross means, and why the values can't be compared between coins.
+- [Bollinger Bands explained for crypto charts](https://backflippedstudios.com/crypto-ta/guides/bollinger-bands-explained-crypto/): How the bands are calculated, what a touch and a squeeze mean, and how %B and Band Width fit in.
+- [SMA vs EMA on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/sma-vs-ema-crypto/): How the two averages are calculated, why the EMA turns sooner, and what common periods cover on a 24/7 market.
+- [Which time frame to look at on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/best-time-frame-crypto-charts/): How to match the chart period to your question, why to check a second one, and when crypto candles close.
+- [What backtesting is, and what it cannot tell you](https://backflippedstudios.com/crypto-ta/guides/what-is-backtesting-crypto/): How a trading rule is replayed on past prices, what the result numbers mean, and why a good result proves little.
+- [Moving average crossovers: what they are and how they are tested](https://backflippedstudios.com/crypto-ta/guides/moving-average-crossover-explained/): What a crossover, a golden cross and a death cross are, why they lag, and the steps a backtest follows.
+- [How to calculate pivot points for a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-calculate-crypto-pivot-points/): The classic pivot formulas, a worked Bitcoin example, and how to pick a daily close on a 24/7 market.
+- [How crypto price alerts work and why they can be late](https://backflippedstudios.com/crypto-ta/guides/why-crypto-price-alerts-are-late/): The two ways alerts are built, the reasons one arrives late or never, and settings that help.
+- [What market cap rank means in crypto](https://backflippedstudios.com/crypto-ta/guides/what-market-cap-rank-means/): How market cap and rank are worked out, what the supply figures mean, and what the ranking leaves out.
+- [Why crypto prices differ between exchanges and apps](https://backflippedstudios.com/crypto-ta/guides/why-crypto-prices-differ-between-exchanges/): Why every exchange has its own price, what keeps them close, and what the gaps do to charts and alerts.
+- [BTC pair vs USD pair: reading a chart priced in Bitcoin](https://backflippedstudios.com/crypto-ta/guides/btc-pair-vs-usd-chart/): What ETH/BTC and other BTC pairs measure, why they can move against the dollar chart, and where they mislead.
+- [How to read the Ichimoku cloud on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/): The five Ichimoku lines, how the cloud is read, why two lines sit ahead of price, and settings used for crypto.
+- [How to read volume on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-trading-volume/): What volume bars and 24h volume measure, how OBV works, and why crypto volume depends on the exchange.
 
 ## Indicator reference
 
-- [Technical indicators: formulas, settings and limits](https://acorbin3.github.io/crypto-ta/indicators/): Formulas, worked examples and default settings for the indicators on a crypto chart.
-- [Average Directional Index (ADX): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/adx-indicator/): Trend strength from 0 to 100, with +DI and −DI for direction. Every step of Wilder's calculation.
-- [Aroon indicator: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/aroon-indicator/): How long ago the highest high and lowest low were made, as two lines from 0 to 100, plus the oscillator.
-- [Parabolic SAR: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/parabolic-sar/): Trailing dots that flip sides when price touches them. The step-by-step formula and the acceleration factor.
-- [VWAP (Volume Weighted Average Price): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/vwap/): The average price weighted by volume, with the formula and the difference between session and rolling VWAP.
-- [Hull Moving Average (HMA): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/hull-moving-average/): Three weighted moving averages combined to reduce lag. The formula, an example and the overshoot it causes.
-- [Kaufman Adaptive Moving Average (KAMA): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/kaufman-adaptive-moving-average/): A moving average that speeds up in straight moves and slows down in chop. Efficiency ratio and formula.
-- [Zero Lag EMA (ZLEMA): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/zero-lag-ema/): An EMA fed a price pushed forward by its own recent change. Formula, example and the catch.
-- [EMA ribbon: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/ema-ribbon/): Several EMAs of rising length drawn together. The periods, the formula and how the fan is read.
-- [ZigZag indicator: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/zigzag-indicator/): Straight lines between swings larger than a set percentage. The rule, an example and why the last leg moves.
-- [Stochastic Oscillator: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/stochastic-oscillator/): Where the close sits in the recent high to low range, from 0 to 100, with the %K and %D formulas.
-- [Commodity Channel Index (CCI): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/commodity-channel-index/): How far price sits from its average, scaled by mean deviation. The formula and the meaning of plus and minus 100.
-- [Williams %R: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/williams-percent-r/): How close the latest close is to the top of the recent range, on a scale from 0 down to −100.
-- [Awesome Oscillator: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/awesome-oscillator/): A 5-period average of the candle midpoint minus a 34-period one, with the formula and a worked example.
-- [Rate of Change (ROC): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/rate-of-change/): The percentage change in the close over the last N candles, with the formula and the effect of the period.
-- [Chande Momentum Oscillator (CMO): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/chande-momentum-oscillator/): Sum of gains minus sum of losses, divided by their total, from −100 to +100. Formula and comparison with RSI.
-- [Coppock Curve: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/coppock-curve/): A weighted average of two rates of change added together, built for monthly charts. Formula and limits.
-- [Fisher Transform: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/fisher-transform/): Price's position in its recent range, stretched by a log formula into sharp peaks. All four steps with an example.
-- [Percentage Price Oscillator (PPO): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/percentage-price-oscillator/): MACD as a percentage of the slower average, so coins at different prices can be compared. Formula and settings.
-- [Detrended Price Oscillator (DPO): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/detrended-price-oscillator/): Price minus a moving average from half a period earlier, used to look at swings around the trend.
-- [Keltner Channel: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/keltner-channel/): An EMA with bands set by average true range. Formula, true range explained, and the comparison with Bollinger Bands.
-- [Chandelier Exit: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/chandelier-exit/): A trailing line a few ATRs below the recent highest high, or above the lowest low. Both formulas.
-- [Bollinger %B: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/bollinger-percent-b/): Where the close sits between the Bollinger Bands, as one number: 0 at the lower band and 1 at the upper.
-- [Bollinger Band Width: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/bollinger-band-width/): The gap between the Bollinger Bands divided by the middle band. Low readings mark a squeeze.
-- [Standard deviation indicator: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/standard-deviation-indicator/): How widely recent closes are spread around their average. Step-by-step formula, variance and standard error.
-- [Ulcer Index: formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/ulcer-index/): A downside-only measure: how deep and how long price has been below its recent high. Formula and example.
-- [On Balance Volume (OBV): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/on-balance-volume/): A running total that adds volume on up closes and subtracts it on down closes. Formula and five-candle example.
-- [Chaikin Money Flow (CMF): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/chaikin-money-flow/): Volume weighted by where each candle closed in its range, averaged over a period. Runs from −1 to +1.
-- [Accumulation Distribution line (A/D): formula, settings and how to read it](https://acorbin3.github.io/crypto-ta/indicators/accumulation-distribution/): A running total of volume weighted by where each candle closed in its range. Formula and comparison with OBV.
-- [Positive and Negative Volume Index (PVI and NVI): formula, settings and how to read them](https://acorbin3.github.io/crypto-ta/indicators/positive-negative-volume-index/): Two running indexes: one follows price on rising-volume candles, the other on falling-volume candles.
-- [DeMark pivot points: formula, settings and how to read them](https://acorbin3.github.io/crypto-ta/indicators/demark-pivot-points/): One support and one resistance level from the previous period, weighted by how that period closed.
-- [Fibonacci pivot points: formula, settings and how to read them](https://acorbin3.github.io/crypto-ta/indicators/fibonacci-pivot-points/): The classic pivot plus and minus 38.2%, 61.8% and 100% of the previous range. Formula and worked example.
+- [Technical indicators: formulas, settings and limits](https://backflippedstudios.com/crypto-ta/indicators/): Formulas, worked examples and default settings for the indicators on a crypto chart.
+- [Average Directional Index (ADX): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/adx-indicator/): Trend strength from 0 to 100, with +DI and −DI for direction. Every step of Wilder's calculation.
+- [Aroon indicator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/aroon-indicator/): How long ago the highest high and lowest low were made, as two lines from 0 to 100, plus the oscillator.
+- [Parabolic SAR: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/parabolic-sar/): Trailing dots that flip sides when price touches them. The step-by-step formula and the acceleration factor.
+- [VWAP (Volume Weighted Average Price): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/vwap/): The average price weighted by volume, with the formula and the difference between session and rolling VWAP.
+- [Hull Moving Average (HMA): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/hull-moving-average/): Three weighted moving averages combined to reduce lag. The formula, an example and the overshoot it causes.
+- [Kaufman Adaptive Moving Average (KAMA): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/kaufman-adaptive-moving-average/): A moving average that speeds up in straight moves and slows down in chop. Efficiency ratio and formula.
+- [Zero Lag EMA (ZLEMA): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/zero-lag-ema/): An EMA fed a price pushed forward by its own recent change. Formula, example and the catch.
+- [EMA ribbon: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/ema-ribbon/): Several EMAs of rising length drawn together. The periods, the formula and how the fan is read.
+- [ZigZag indicator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/zigzag-indicator/): Straight lines between swings larger than a set percentage. The rule, an example and why the last leg moves.
+- [Stochastic Oscillator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/stochastic-oscillator/): Where the close sits in the recent high to low range, from 0 to 100, with the %K and %D formulas.
+- [Commodity Channel Index (CCI): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/commodity-channel-index/): How far price sits from its average, scaled by mean deviation. The formula and the meaning of plus and minus 100.
+- [Williams %R: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/williams-percent-r/): How close the latest close is to the top of the recent range, on a scale from 0 down to −100.
+- [Awesome Oscillator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/awesome-oscillator/): A 5-period average of the candle midpoint minus a 34-period one, with the formula and a worked example.
+- [Rate of Change (ROC): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/rate-of-change/): The percentage change in the close over the last N candles, with the formula and the effect of the period.
+- [Chande Momentum Oscillator (CMO): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/chande-momentum-oscillator/): Sum of gains minus sum of losses, divided by their total, from −100 to +100. Formula and comparison with RSI.
+- [Coppock Curve: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/coppock-curve/): A weighted average of two rates of change added together, built for monthly charts. Formula and limits.
+- [Fisher Transform: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/fisher-transform/): Price's position in its recent range, stretched by a log formula into sharp peaks. All four steps with an example.
+- [Percentage Price Oscillator (PPO): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/percentage-price-oscillator/): MACD as a percentage of the slower average, so coins at different prices can be compared. Formula and settings.
+- [Detrended Price Oscillator (DPO): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/detrended-price-oscillator/): Price minus a moving average from half a period earlier, used to look at swings around the trend.
+- [Keltner Channel: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/keltner-channel/): An EMA with bands set by average true range. Formula, true range explained, and the comparison with Bollinger Bands.
+- [Chandelier Exit: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/chandelier-exit/): A trailing line a few ATRs below the recent highest high, or above the lowest low. Both formulas.
+- [Bollinger %B: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/bollinger-percent-b/): Where the close sits between the Bollinger Bands, as one number: 0 at the lower band and 1 at the upper.
+- [Bollinger Band Width: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/bollinger-band-width/): The gap between the Bollinger Bands divided by the middle band. Low readings mark a squeeze.
+- [Standard deviation indicator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/standard-deviation-indicator/): How widely recent closes are spread around their average. Step-by-step formula, variance and standard error.
+- [Ulcer Index: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/ulcer-index/): A downside-only measure: how deep and how long price has been below its recent high. Formula and example.
+- [On Balance Volume (OBV): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/on-balance-volume/): A running total that adds volume on up closes and subtracts it on down closes. Formula and five-candle example.
+- [Chaikin Money Flow (CMF): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/chaikin-money-flow/): Volume weighted by where each candle closed in its range, averaged over a period. Runs from −1 to +1.
+- [Accumulation Distribution line (A/D): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/accumulation-distribution/): A running total of volume weighted by where each candle closed in its range. Formula and comparison with OBV.
+- [Positive and Negative Volume Index (PVI and NVI): formula, settings and how to read them](https://backflippedstudios.com/crypto-ta/indicators/positive-negative-volume-index/): Two running indexes: one follows price on rising-volume candles, the other on falling-volume candles.
+- [DeMark pivot points: formula, settings and how to read them](https://backflippedstudios.com/crypto-ta/indicators/demark-pivot-points/): One support and one resistance level from the previous period, weighted by how that period closed.
+- [Fibonacci pivot points: formula, settings and how to read them](https://backflippedstudios.com/crypto-ta/indicators/fibonacci-pivot-points/): The classic pivot plus and minus 38.2%, 61.8% and 100% of the previous range. Formula and worked example.
 
 ## Calculators
 
-- [Crypto calculators](https://acorbin3.github.io/crypto-ta/crypto-calculators/): Calculators for profit and loss, average cost, break-even, market cap, satoshis and chart levels.
-- [Crypto profit calculator: profit and loss after fees](https://acorbin3.github.io/crypto-ta/crypto-calculators/crypto-profit-calculator/): Profit or loss on a trade from buy price, sell price, amount and the fee on each side.
-- [Crypto average cost calculator for several buys (DCA)](https://acorbin3.github.io/crypto-ta/crypto-calculators/crypto-average-cost-calculator/): Average cost per coin from several buys at different prices, as used in dollar cost averaging.
-- [Percentage change calculator for crypto prices](https://acorbin3.github.io/crypto-ta/crypto-calculators/percentage-change-calculator/): Percentage change between two prices, and the gain needed to recover from a given loss.
-- [Crypto break-even price calculator, with fees](https://acorbin3.github.io/crypto-ta/crypto-calculators/break-even-price-calculator/): The sell price at which a trade covers its buy fee and sell fee and ends at exactly zero.
-- [Satoshi to bitcoin converter: sats to BTC and BTC to sats](https://acorbin3.github.io/crypto-ta/crypto-calculators/satoshi-to-bitcoin-converter/): Convert between satoshis and bitcoin in either direction. 1 BTC is 100,000,000 satoshis.
-- [Fibonacci retracement calculator](https://acorbin3.github.io/crypto-ta/crypto-calculators/fibonacci-retracement-calculator/): Retracement levels at 23.6%, 38.2%, 50%, 61.8% and 78.6% between a swing high and a swing low.
-- [Crypto price target calculator: what a holding is worth at a price](https://acorbin3.github.io/crypto-ta/crypto-calculators/crypto-price-target-calculator/): What a holding would be worth at a price you choose, with the gain and the multiple of your cost.
-- [Crypto market cap calculator](https://acorbin3.github.io/crypto-ta/crypto-calculators/market-cap-calculator/): Market cap from price and circulating supply, plus fully diluted valuation and the price at another market cap.
-- [Pivot point calculator: classic, Fibonacci and DeMark levels](https://acorbin3.github.io/crypto-ta/crypto-calculators/pivot-point-calculator/): Classic, Fibonacci and DeMark pivot levels from the previous period's open, high, low and close.
+- [Crypto calculators](https://backflippedstudios.com/crypto-ta/crypto-calculators/): Calculators for profit and loss, average cost, break-even, market cap, satoshis and chart levels.
+- [Crypto profit calculator: profit and loss after fees](https://backflippedstudios.com/crypto-ta/crypto-calculators/crypto-profit-calculator/): Profit or loss on a trade from buy price, sell price, amount and the fee on each side.
+- [Crypto average cost calculator for several buys (DCA)](https://backflippedstudios.com/crypto-ta/crypto-calculators/crypto-average-cost-calculator/): Average cost per coin from several buys at different prices, as used in dollar cost averaging.
+- [Percentage change calculator for crypto prices](https://backflippedstudios.com/crypto-ta/crypto-calculators/percentage-change-calculator/): Percentage change between two prices, and the gain needed to recover from a given loss.
+- [Crypto break-even price calculator, with fees](https://backflippedstudios.com/crypto-ta/crypto-calculators/break-even-price-calculator/): The sell price at which a trade covers its buy fee and sell fee and ends at exactly zero.
+- [Satoshi to bitcoin converter: sats to BTC and BTC to sats](https://backflippedstudios.com/crypto-ta/crypto-calculators/satoshi-to-bitcoin-converter/): Convert between satoshis and bitcoin in either direction. 1 BTC is 100,000,000 satoshis.
+- [Fibonacci retracement calculator](https://backflippedstudios.com/crypto-ta/crypto-calculators/fibonacci-retracement-calculator/): Retracement levels at 23.6%, 38.2%, 50%, 61.8% and 78.6% between a swing high and a swing low.
+- [Crypto price target calculator: what a holding is worth at a price](https://backflippedstudios.com/crypto-ta/crypto-calculators/crypto-price-target-calculator/): What a holding would be worth at a price you choose, with the gain and the multiple of your cost.
+- [Crypto market cap calculator](https://backflippedstudios.com/crypto-ta/crypto-calculators/market-cap-calculator/): Market cap from price and circulating supply, plus fully diluted valuation and the price at another market cap.
+- [Pivot point calculator: classic, Fibonacci and DeMark levels](https://backflippedstudios.com/crypto-ta/crypto-calculators/pivot-point-calculator/): Classic, Fibonacci and DeMark pivot levels from the previous period's open, high, low and close.
 
 ## Crypto terms
 
-- [Crypto chart and market terms, explained](https://acorbin3.github.io/crypto-ta/crypto-terms/): Plain definitions of crypto market and chart terms, each with a worked example.
-- [What is market cap in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/market-cap/): Price multiplied by circulating supply: the usual measure of a coin's size.
-- [What is circulating supply in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/circulating-supply/): The number of coins that exist and are free to trade now. The figure behind market cap.
-- [What is total supply in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/total-supply/): Every coin that exists today, locked ones included: coins created minus coins burned.
-- [What is max supply in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/max-supply/): The most coins that can ever exist under a coin's rules. Not every coin has one.
-- [What is fully diluted valuation (FDV) in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/fully-diluted-valuation/): Price multiplied by max supply: the market cap a coin would have with every coin issued.
-- [What is trading volume in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/trading-volume/): The amount of a coin traded over a period: 24 hours on market lists, one candle on a chart.
-- [What is liquidity in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/liquidity/): How easily a coin can be traded without the trade moving the price.
-- [What is slippage in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/slippage/): The gap between the price you expected and the average price your order filled at.
-- [What is the spread in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/spread/): The gap between the best buy offer (bid) and the best sell offer (ask). A cost of trading.
-- [What is an order book in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/order-book/): An exchange's live list of open buy orders (bids) and sell orders (asks), sorted by price.
-- [What is a market order in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/market-order/): An order to buy or sell immediately at the best available prices. Certain to fill, at an uncertain price.
-- [What is a limit order in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/limit-order/): An order to buy or sell at a set price or better. You control the price, and it may not fill.
-- [What is a stop order in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/stop-order/): An order that activates only when price reaches a trigger level, then becomes a market or limit order.
-- [What is a candlestick in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/candlestick/): A chart shape showing the open, high, low and close of one period of time.
-- [What is a time frame on a crypto chart?](https://acorbin3.github.io/crypto-ta/crypto-terms/time-frame/): The amount of time each candle on a chart covers, such as 15 minutes, 4 hours or 1 day.
-- [What are support and resistance in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/support-and-resistance/): Price areas where falls (support) or rises (resistance) have tended to stop in the past.
-- [What is a trend line in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/trend-line/): A straight line drawn through successive lows in a rise, or successive highs in a fall.
-- [What does ATH mean in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/all-time-high/): ATH is the all-time high: the highest price a coin has ever traded at.
-- [What is volatility in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/volatility/): How much and how fast a price moves, usually measured as the standard deviation of its changes.
-- [What is a stablecoin?](https://acorbin3.github.io/crypto-ta/crypto-terms/stablecoin/): A cryptocurrency designed to hold a steady value, usually one US dollar per coin.
-- [What is a trading pair in crypto?](https://acorbin3.github.io/crypto-ta/crypto-terms/trading-pair/): Two assets priced against each other, such as BTC/USD: how much of the second buys one of the first.
-- [Base currency and quote currency in a crypto pair](https://acorbin3.github.io/crypto-ta/crypto-terms/base-and-quote-currency/): In BTC/USD, BTC is the base (what is priced) and USD is the quote (what the price is in).
-- [Bull market and bear market: what they mean in crypto](https://acorbin3.github.io/crypto-ta/crypto-terms/bull-and-bear-market/): A bull market is a sustained rise in prices and a bear market a sustained fall.
-- [What is a moving average crossover?](https://acorbin3.github.io/crypto-ta/crypto-terms/moving-average-crossover/): The moment a short-period moving average crosses a longer one, up or down.
-- [What do overbought and oversold mean?](https://acorbin3.github.io/crypto-ta/crypto-terms/overbought-and-oversold/): Labels for an indicator reading near the top or bottom of its range, such as RSI above 70 or below 30.
-- [What is divergence in crypto trading?](https://acorbin3.github.io/crypto-ta/crypto-terms/divergence/): Price and an indicator moving in opposite directions, such as a higher price high with a lower RSI high.
-- [What is a backtest?](https://acorbin3.github.io/crypto-ta/crypto-terms/backtest/): A simulation that applies a fixed trading rule to past prices and adds up the result.
-- [What is drawdown?](https://acorbin3.github.io/crypto-ta/crypto-terms/drawdown/): The fall from a peak to a later low, as a percentage of the peak. Max drawdown is the largest one.
+- [Crypto chart and market terms, explained](https://backflippedstudios.com/crypto-ta/crypto-terms/): Plain definitions of crypto market and chart terms, each with a worked example.
+- [What is market cap in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/market-cap/): Price multiplied by circulating supply: the usual measure of a coin's size.
+- [What is circulating supply in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/circulating-supply/): The number of coins that exist and are free to trade now. The figure behind market cap.
+- [What is total supply in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/total-supply/): Every coin that exists today, locked ones included: coins created minus coins burned.
+- [What is max supply in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/max-supply/): The most coins that can ever exist under a coin's rules. Not every coin has one.
+- [What is fully diluted valuation (FDV) in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/fully-diluted-valuation/): Price multiplied by max supply: the market cap a coin would have with every coin issued.
+- [What is trading volume in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/trading-volume/): The amount of a coin traded over a period: 24 hours on market lists, one candle on a chart.
+- [What is liquidity in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/liquidity/): How easily a coin can be traded without the trade moving the price.
+- [What is slippage in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/slippage/): The gap between the price you expected and the average price your order filled at.
+- [What is the spread in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/spread/): The gap between the best buy offer (bid) and the best sell offer (ask). A cost of trading.
+- [What is an order book in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/order-book/): An exchange's live list of open buy orders (bids) and sell orders (asks), sorted by price.
+- [What is a market order in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/market-order/): An order to buy or sell immediately at the best available prices. Certain to fill, at an uncertain price.
+- [What is a limit order in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/limit-order/): An order to buy or sell at a set price or better. You control the price, and it may not fill.
+- [What is a stop order in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/stop-order/): An order that activates only when price reaches a trigger level, then becomes a market or limit order.
+- [What is a candlestick in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/candlestick/): A chart shape showing the open, high, low and close of one period of time.
+- [What is a time frame on a crypto chart?](https://backflippedstudios.com/crypto-ta/crypto-terms/time-frame/): The amount of time each candle on a chart covers, such as 15 minutes, 4 hours or 1 day.
+- [What are support and resistance in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/support-and-resistance/): Price areas where falls (support) or rises (resistance) have tended to stop in the past.
+- [What is a trend line in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/trend-line/): A straight line drawn through successive lows in a rise, or successive highs in a fall.
+- [What does ATH mean in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/all-time-high/): ATH is the all-time high: the highest price a coin has ever traded at.
+- [What is volatility in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/volatility/): How much and how fast a price moves, usually measured as the standard deviation of its changes.
+- [What is a stablecoin?](https://backflippedstudios.com/crypto-ta/crypto-terms/stablecoin/): A cryptocurrency designed to hold a steady value, usually one US dollar per coin.
+- [What is a trading pair in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/trading-pair/): Two assets priced against each other, such as BTC/USD: how much of the second buys one of the first.
+- [Base currency and quote currency in a crypto pair](https://backflippedstudios.com/crypto-ta/crypto-terms/base-and-quote-currency/): In BTC/USD, BTC is the base (what is priced) and USD is the quote (what the price is in).
+- [Bull market and bear market: what they mean in crypto](https://backflippedstudios.com/crypto-ta/crypto-terms/bull-and-bear-market/): A bull market is a sustained rise in prices and a bear market a sustained fall.
+- [What is a moving average crossover?](https://backflippedstudios.com/crypto-ta/crypto-terms/moving-average-crossover/): The moment a short-period moving average crosses a longer one, up or down.
+- [What do overbought and oversold mean?](https://backflippedstudios.com/crypto-ta/crypto-terms/overbought-and-oversold/): Labels for an indicator reading near the top or bottom of its range, such as RSI above 70 or below 30.
+- [What is divergence in crypto trading?](https://backflippedstudios.com/crypto-ta/crypto-terms/divergence/): Price and an indicator moving in opposite directions, such as a higher price high with a lower RSI high.
+- [What is a backtest?](https://backflippedstudios.com/crypto-ta/crypto-terms/backtest/): A simulation that applies a fixed trading rule to past prices and adds up the result.
+- [What is drawdown?](https://backflippedstudios.com/crypto-ta/crypto-terms/drawdown/): The fall from a peak to a later low, as a percentage of the peak. Max drawdown is the largest one.
 
 ## Common questions
 
@@ -130,7 +130,7 @@ Crypto-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios
 
 # A crypto chart with RSI, MACD and 50+ other indicators
 
-URL: https://acorbin3.github.io/crypto-ta/crypto-chart-rsi-macd/
+URL: https://backflippedstudios.com/crypto-ta/crypto-chart-rsi-macd/
 
 Crypto-TA is a phone app that draws RSI, MACD, Bollinger Bands and more than 50 other technical indicators on a live crypto candlestick chart. You switch an indicator on, set its periods and pick its colors. It is on the App Store and Google Play, with no account to create and no ads.
 
@@ -182,7 +182,7 @@ If you want to see how a simple rule built on one of these indicators would have
 
 # Backtest a crypto strategy on your phone, with no code
 
-URL: https://acorbin3.github.io/crypto-ta/backtest-crypto-strategy-app/
+URL: https://backflippedstudios.com/crypto-ta/backtest-crypto-strategy-app/
 
 Crypto-TA is a charting app for iPhone and Android with a Backtest button. One tap runs six preset strategies, including a MACD signal cross and RSI 30/70, against the candles on your chart and ranks them next to buy and hold. The results describe past prices only and do not predict what happens next.
 
@@ -230,7 +230,7 @@ Slippage is not modeled, and real trading has costs and delays that a simulation
 
 # Crypto price alerts with no account and no sign-up
 
-URL: https://acorbin3.github.io/crypto-ta/crypto-price-alert-no-account/
+URL: https://backflippedstudios.com/crypto-ta/crypto-price-alert-no-account/
 
 Crypto-TA lets you set a price alert for Bitcoin or any other coin in its list of 250 without creating an account. Type a price, choose above or below, and your phone shows a notification once the coin crosses it. The app is on the App Store and Google Play, and your alerts are stored only on your device.
 
@@ -274,7 +274,7 @@ An alert fires once. After it sends its notification it removes itself, so you d
 
 # A crypto market cap list for your phone: the top 250 coins
 
-URL: https://acorbin3.github.io/crypto-ta/crypto-market-cap-list-app/
+URL: https://backflippedstudios.com/crypto-ta/crypto-market-cap-list-app/
 
 The Markets tab in Crypto-TA lists the top 250 coins by market cap, each with its price, its 24-hour change and a small 7-day chart. Star the coins you follow and they stay at the top of the list. The app is on the App Store and Google Play, with no ads and no account.
 
@@ -309,7 +309,7 @@ Market data can be delayed, incomplete or briefly unavailable. The list is an ov
 
 # A crypto candlestick chart app with 13 time periods
 
-URL: https://acorbin3.github.io/crypto-ta/crypto-candlestick-chart-app/
+URL: https://backflippedstudios.com/crypto-ta/crypto-candlestick-chart-app/
 
 Crypto-TA draws live candlestick charts for about 250 coins on iPhone, iPad and Android. Pick one of 13 time periods between 1 minute and 1 week, price a coin in USD, BTC or ETH, and pan, zoom or use a crosshair to read exact values. There are no ads and there is no account to create.
 
@@ -349,7 +349,7 @@ The share button at the top of the chart saves what you see, indicators included
 
 # Pivot points on a crypto chart: support and resistance levels
 
-URL: https://acorbin3.github.io/crypto-ta/crypto-pivot-points-app/
+URL: https://backflippedstudios.com/crypto-ta/crypto-pivot-points-app/
 
 Crypto-TA is a phone charting app that calculates pivot points for a coin and draws them on its candlestick chart. Switch on classic pivots with three support and three resistance levels, DeMark pivots or Fibonacci levels. It is on the App Store and Google Play, with no account and no ads.
 
@@ -398,7 +398,7 @@ Levels sit on the same chart as your other indicators. If one of them matters to
 
 # How to read a crypto candlestick chart
 
-URL: https://acorbin3.github.io/crypto-ta/guides/how-to-read-crypto-candlestick-chart/
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-candlestick-chart/
 
 Each candle shows four prices for one slice of time: where the price opened, the highest and lowest it reached, and where it closed. The thick body runs from open to close, the thin wicks reach to the high and the low, and the color tells you whether the close was above or below the open.
 
@@ -449,7 +449,7 @@ Candles are green when the close is at or above the open and red when it is belo
 
 # How to read RSI on a crypto chart
 
-URL: https://acorbin3.github.io/crypto-ta/guides/how-to-read-rsi-crypto/
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-read-rsi-crypto/
 
 RSI, the Relative Strength Index, is a number from 0 to 100 that compares the size of recent gains with the size of recent losses, usually over 14 candles. A reading above 70 is commonly called overbought and one below 30 oversold. Those labels only describe how one-sided recent trading has been, and they do not say the price is about to turn.
 
@@ -496,7 +496,7 @@ RSI is often read next to MACD, which tracks momentum in a different way.
 
 # MACD explained for crypto charts
 
-URL: https://acorbin3.github.io/crypto-ta/guides/macd-explained-for-crypto/
+URL: https://backflippedstudios.com/crypto-ta/guides/macd-explained-for-crypto/
 
 MACD is the difference between a fast and a slow exponential moving average of price, normally 12 and 26 periods. A 9-period average of that difference is the signal line, and the histogram is the gap between the two. Together they show whether recent momentum is building or fading, always with some delay.
 
@@ -543,7 +543,7 @@ Both sit in the Momentum group of its indicator list for crypto charts, alongsid
 
 # Bollinger Bands explained for crypto charts
 
-URL: https://acorbin3.github.io/crypto-ta/guides/bollinger-bands-explained-crypto/
+URL: https://backflippedstudios.com/crypto-ta/guides/bollinger-bands-explained-crypto/
 
 Bollinger Bands are three lines: a 20-period simple moving average, with a band two standard deviations above it and another two below. The bands widen when price has been volatile and narrow when it has been quiet. A price at the upper or lower band is high or low compared with its own recent range, which describes the recent past and forecasts nothing.
 
@@ -591,7 +591,7 @@ The middle band is a plain moving average, which is covered in SMA vs EMA.
 
 # SMA vs EMA on a crypto chart
 
-URL: https://acorbin3.github.io/crypto-ta/guides/sma-vs-ema-crypto/
+URL: https://backflippedstudios.com/crypto-ta/guides/sma-vs-ema-crypto/
 
 A simple moving average (SMA) is the plain average of the last N closes, with every candle counted equally. An exponential moving average (EMA) gives the newest closes more weight, so it turns sooner when price changes direction. The EMA reacts faster and the SMA is steadier, and neither is more accurate.
 
@@ -635,7 +635,7 @@ Crypto-TA has both lines in the Trend group of its indicators for crypto charts.
 
 # Which time frame to look at on a crypto chart
 
-URL: https://acorbin3.github.io/crypto-ta/guides/best-time-frame-crypto-charts/
+URL: https://backflippedstudios.com/crypto-ta/guides/best-time-frame-crypto-charts/
 
 No time frame is best for everyone. Pick the period that matches how long you care about a move: minutes for the next hour, hours for the next few days, days and weeks for the long run. Then check one longer period for context, because a trend on a short chart is often a small wiggle on a longer one.
 
@@ -682,7 +682,7 @@ Crypto-TA is a candlestick chart app for crypto with 13 periods: 1m, 3m, 5m, 15m
 
 # What backtesting is, and what it cannot tell you
 
-URL: https://acorbin3.github.io/crypto-ta/guides/what-is-backtesting-crypto/
+URL: https://backflippedstudios.com/crypto-ta/guides/what-is-backtesting-crypto/
 
 Backtesting means applying a fixed trading rule to past price data and adding up what would have happened. It shows how the rule behaved on that stretch of history, including how often it traded and how deep its losses went. It cannot show how the rule will do next, because past results do not predict future ones.
 
@@ -734,7 +734,7 @@ Rules are judged on the close and fill at the next open, and the current version
 
 # Moving average crossovers: what they are and how they are tested
 
-URL: https://acorbin3.github.io/crypto-ta/guides/moving-average-crossover-explained/
+URL: https://backflippedstudios.com/crypto-ta/guides/moving-average-crossover-explained/
 
 A moving average crossover happens when a short-period average of price crosses a longer-period one. The short average rising above the long one means recent prices are higher than the longer-run average, and a cross below means the reverse. It is a simple, late summary of a move that has already begun, and testing it on past candles shows how late.
 
@@ -785,7 +785,7 @@ The periods are fixed. The app's own SMA and EMA lines go up to 50 periods, so t
 
 # How to calculate pivot points for a crypto chart
 
-URL: https://acorbin3.github.io/crypto-ta/guides/how-to-calculate-crypto-pivot-points/
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-calculate-crypto-pivot-points/
 
 A pivot point is the average of the previous period's high, low and close: P = (high + low + close) / 3. Support and resistance levels are then worked out from P and the previous range. In crypto the tricky part is deciding where the previous day ends, since the market never closes.
 
@@ -849,7 +849,7 @@ You can do the sums by hand each day, or let a chart do them. Crypto-TA is a cry
 
 # How crypto price alerts work and why they can be late
 
-URL: https://acorbin3.github.io/crypto-ta/guides/why-crypto-price-alerts-are-late/
+URL: https://backflippedstudios.com/crypto-ta/guides/why-crypto-price-alerts-are-late/
 
 A price alert is a repeated check: something compares the latest price with your level and sends a notification once it is crossed. That check runs either on a company's server or on your own phone, on a schedule. Alerts arrive late when the check runs rarely, when the phone holds back background work, or when the price source differs from the one you watch.
 
@@ -901,7 +901,7 @@ Alerts are set in US dollars, are checked against CoinGecko prices and fire once
 
 # What market cap rank means in crypto
 
-URL: https://acorbin3.github.io/crypto-ta/guides/what-market-cap-rank-means/
+URL: https://backflippedstudios.com/crypto-ta/guides/what-market-cap-rank-means/
 
 Market cap is a coin's price multiplied by its circulating supply, the number of coins available to trade. Market cap rank is the coin's position when all coins are sorted by that figure, so rank 1 is the largest. It measures size on paper and says nothing certain about quality, safety or how easy the coin is to sell.
 
@@ -948,7 +948,7 @@ The supply on that card is the total supply when the data includes one, so price
 
 # Why crypto prices differ between exchanges and apps
 
-URL: https://acorbin3.github.io/crypto-ta/guides/why-crypto-prices-differ-between-exchanges/
+URL: https://backflippedstudios.com/crypto-ta/guides/why-crypto-prices-differ-between-exchanges/
 
 There is no official price for Bitcoin or any other coin. Every exchange has its own order book, and its price is simply the last trade made there. Traders who buy on one exchange and sell on another keep the prices close, while fees, delays and different quote currencies stop them from matching exactly.
 
@@ -993,7 +993,7 @@ Its Markets list and price alerts use CoinGecko prices, so they can differ sligh
 
 # BTC pair vs USD pair: reading a chart priced in Bitcoin
 
-URL: https://acorbin3.github.io/crypto-ta/guides/btc-pair-vs-usd-chart/
+URL: https://backflippedstudios.com/crypto-ta/guides/btc-pair-vs-usd-chart/
 
 A USD pair shows how many dollars one coin costs. A BTC pair, such as ETH/BTC, shows how many bitcoin one coin costs, so it rises only when the coin does better than Bitcoin and falls when it does worse. The two charts of the same coin can point in opposite directions and both be correct.
 
@@ -1041,7 +1041,7 @@ The source of the candles is named at the top right of the chart. The Markets li
 
 # How to read the Ichimoku cloud on a crypto chart
 
-URL: https://acorbin3.github.io/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/
 
 The Ichimoku cloud is five lines drawn from the midpoints of recent highs and lows, plus the closing price shifted back in time. Two of the lines are drawn ahead of the latest candle, and the space between them is the cloud. Price above the cloud is read as an uptrend and price below it as a downtrend, with the usual delay of anything built from past prices.
 
@@ -1090,7 +1090,7 @@ The four periods start at 9, 26, 52 and 26. The first two and the shift go up to
 
 # How to read volume on a crypto chart
 
-URL: https://acorbin3.github.io/crypto-ta/guides/how-to-read-crypto-trading-volume/
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-trading-volume/
 
 Volume is the amount of a coin that changed hands during a candle, drawn as a bar under the price. Tall bars mean heavy trading in that period and short bars mean light trading. On a crypto chart the bars normally count trades on one exchange only, which is the first thing to know before reading anything into them.
 

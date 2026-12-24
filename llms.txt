@@ -1,0 +1,51 @@
+# Crypto-TA
+
+> Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.
+
+Crypto-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download, with no ads, no in-app purchases and no account. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169)
+- [Google Play](https://play.google.com/store/apps/details?id=com.backflippedstudios.cryptota)
+
+## Features
+
+- [Crypto-TA overview](https://acorbin3.github.io/crypto-ta/): Candlestick charts for about 250 coins with 50+ indicators, one-tap backtests on past prices and price alerts. On iPhone and Android, no account.
+- [A crypto chart with RSI, MACD and 50+ other indicators](https://acorbin3.github.io/crypto-ta/crypto-chart-rsi-macd/): Add RSI, MACD, Bollinger Bands and 50+ other indicators to a live crypto candlestick chart on iPhone or Android. No account and no ads.
+- [Backtest a crypto strategy on your phone, with no code](https://acorbin3.github.io/crypto-ta/backtest-crypto-strategy-app/): Run six preset strategies, such as a MACD cross or RSI 30/70, against past candles for a coin and compare each with buy and hold. No code needed.
+- [Crypto price alerts with no account and no sign-up](https://acorbin3.github.io/crypto-ta/crypto-price-alert-no-account/): Set a price alert for Bitcoin or any of the top 250 coins and get a notification when it crosses your price. No sign-up and no ads.
+- [A crypto market cap list for your phone: the top 250 coins](https://acorbin3.github.io/crypto-ta/crypto-market-cap-list-app/): See the top 250 coins by market cap with price, 24-hour change and a 7-day trend line. Star favorites to keep them on top. No account, no ads.
+- [A crypto candlestick chart app with 13 time periods](https://acorbin3.github.io/crypto-ta/crypto-candlestick-chart-app/): Live candlestick charts for about 250 coins in 13 time periods, from 1 minute to 1 week. Pan, zoom and read exact values. No ads, no account.
+- [Pivot points on a crypto chart: support and resistance levels](https://acorbin3.github.io/crypto-ta/crypto-pivot-points-app/): Draw classic, DeMark and Fibonacci pivot levels on a crypto candlestick chart. Daily or weekly levels are calculated for you. No account, no ads.
+
+## Guides
+
+- [How to read a crypto candlestick chart](https://acorbin3.github.io/crypto-ta/guides/how-to-read-crypto-candlestick-chart/): What a candle's body, wicks and color tell you, and what changes on a market that never closes.
+- [How to read RSI on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/how-to-read-rsi-crypto/): What the RSI number measures, what 70, 30 and 50 mean, and why it can stay extreme for a long time.
+- [MACD explained for crypto charts](https://acorbin3.github.io/crypto-ta/guides/macd-explained-for-crypto/): The MACD line, signal line and histogram, what each cross means, and why the values can't be compared between coins.
+- [Bollinger Bands explained for crypto charts](https://acorbin3.github.io/crypto-ta/guides/bollinger-bands-explained-crypto/): How the bands are calculated, what a touch and a squeeze mean, and how %B and Band Width fit in.
+- [SMA vs EMA on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/sma-vs-ema-crypto/): How the two averages are calculated, why the EMA turns sooner, and what common periods cover on a 24/7 market.
+- [Which time frame to look at on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/best-time-frame-crypto-charts/): How to match the chart period to your question, why to check a second one, and when crypto candles close.
+- [What backtesting is, and what it cannot tell you](https://acorbin3.github.io/crypto-ta/guides/what-is-backtesting-crypto/): How a trading rule is replayed on past prices, what the result numbers mean, and why a good result proves little.
+- [Moving average crossovers: what they are and how they are tested](https://acorbin3.github.io/crypto-ta/guides/moving-average-crossover-explained/): What a crossover, a golden cross and a death cross are, why they lag, and the steps a backtest follows.
+- [How to calculate pivot points for a crypto chart](https://acorbin3.github.io/crypto-ta/guides/how-to-calculate-crypto-pivot-points/): The classic pivot formulas, a worked Bitcoin example, and how to pick a daily close on a 24/7 market.
+- [How crypto price alerts work and why they can be late](https://acorbin3.github.io/crypto-ta/guides/why-crypto-price-alerts-are-late/): The two ways alerts are built, the reasons one arrives late or never, and settings that help.
+- [What market cap rank means in crypto](https://acorbin3.github.io/crypto-ta/guides/what-market-cap-rank-means/): How market cap and rank are worked out, what the supply figures mean, and what the ranking leaves out.
+- [Why crypto prices differ between exchanges and apps](https://acorbin3.github.io/crypto-ta/guides/why-crypto-prices-differ-between-exchanges/): Why every exchange has its own price, what keeps them close, and what the gaps do to charts and alerts.
+- [BTC pair vs USD pair: reading a chart priced in Bitcoin](https://acorbin3.github.io/crypto-ta/guides/btc-pair-vs-usd-chart/): What ETH/BTC and other BTC pairs measure, why they can move against the dollar chart, and where they mislead.
+- [How to read the Ichimoku cloud on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/): The five Ichimoku lines, how the cloud is read, why two lines sit ahead of price, and settings used for crypto.
+- [How to read volume on a crypto chart](https://acorbin3.github.io/crypto-ta/guides/how-to-read-crypto-trading-volume/): What volume bars and 24h volume measure, how OBV works, and why crypto volume depends on the exchange.
+
+## Common questions
+
+- Is Crypto-TA free? It is free to download and has no ads and no in-app purchases. Every indicator, the backtests and the price alerts are included.
+- Which coins does it cover? The top 250 coins by market cap, including Bitcoin and Ethereum. Charts can be priced in USD, BTC or ETH.
+- Where does the price data come from? Market data comes from Coinbase and CoinGecko. It can be delayed or briefly unavailable, so don't rely on the app as your only source of prices.
+- Can I buy or sell crypto in the app? No. Crypto-TA is a charting and information tool. It has no wallet and no exchange connection, and it does not give financial advice.
+- Do I need an account? No. There is no sign-in. Your settings, favorites and alerts are stored on your device.
+- What data does the app collect? Anonymous usage statistics and crash reports, with no name or account attached. You can switch them off in the menu on the chart screen.
+
+## Optional
+
+- [Full text of every page](https://acorbin3.github.io/crypto-ta/llms-full.txt)
